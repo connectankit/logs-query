@@ -1,0 +1,830 @@
+[
+  {
+    "level": "error",
+    "message": "Failed to connect to database",
+    "resourceId": "server-1234",
+    "timestamp": "2025-08-10T10:00:00Z",
+    "traceId": "abc-123",
+    "spanId": "span-1",
+    "commit": "5e5342f",
+    "metadata": {
+      "parentResourceId": "server-5678"
+    }
+  },
+  {
+    "level": "info",
+    "message": "Sample log from React Vite UI",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:40:24.624Z",
+    "traceId": "t1",
+    "spanId": "s1",
+    "commit": "abcd123",
+    "metadata": {
+      "example": true
+    }
+  },
+  {
+    "level": "info",
+    "message": "Sample log from React Vite UI",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:40:25.090Z",
+    "traceId": "t1",
+    "spanId": "s1",
+    "commit": "abcd123",
+    "metadata": {
+      "example": true
+    }
+  },
+  {
+    "level": "info",
+    "message": "Sample log from React Vite UI",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:40:31.624Z",
+    "traceId": "t1",
+    "spanId": "s1",
+    "commit": "abcd123",
+    "metadata": {
+      "example": true
+    }
+  },
+  {
+    "level": "info",
+    "message": "New deployment completed",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:41:53.023Z",
+    "traceId": "trace-wdd0qd",
+    "spanId": "span-jjrrya",
+    "commit": "14c4c4f",
+    "metadata": {
+      "example": true,
+      "rand": 465
+    }
+  },
+  {
+    "level": "error",
+    "message": "User login successful",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:41:54.489Z",
+    "traceId": "trace-t5db61",
+    "spanId": "span-df61hy",
+    "commit": "aaeada7",
+    "metadata": {
+      "example": true,
+      "rand": 225
+    }
+  },
+  {
+    "level": "debug",
+    "message": "New deployment completed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:41:55.456Z",
+    "traceId": "trace-yv0mfe",
+    "spanId": "span-zuj7xw",
+    "commit": "c5a74b9",
+    "metadata": {
+      "example": true,
+      "rand": 483
+    }
+  },
+  {
+    "level": "debug",
+    "message": "User login successful",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:41:56.138Z",
+    "traceId": "trace-e32ne8",
+    "spanId": "span-fjm76f",
+    "commit": "61667ed",
+    "metadata": {
+      "example": true,
+      "rand": 636
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Database connection failed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:41:56.905Z",
+    "traceId": "trace-y2vxu3",
+    "spanId": "span-peghh4",
+    "commit": "1d0facb",
+    "metadata": {
+      "example": true,
+      "rand": 858
+    }
+  },
+  {
+    "level": "error",
+    "message": "Memory usage high",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:41:57.789Z",
+    "traceId": "trace-5n5q9y",
+    "spanId": "span-k7kjgy",
+    "commit": "642c038",
+    "metadata": {
+      "example": true,
+      "rand": 60
+    }
+  },
+  {
+    "level": "warn",
+    "message": "User login successful",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:42:01.737Z",
+    "traceId": "trace-3wjkxo",
+    "spanId": "span-wnrrfk",
+    "commit": "839598e",
+    "metadata": {
+      "example": true,
+      "rand": 285
+    }
+  },
+  {
+    "level": "warn",
+    "message": "User login successful",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:42:02.004Z",
+    "traceId": "trace-1qhjw8",
+    "spanId": "span-24g09i",
+    "commit": "4e51b69",
+    "metadata": {
+      "example": true,
+      "rand": 809
+    }
+  },
+  {
+    "level": "info",
+    "message": "Database connection failed",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:42:03.688Z",
+    "traceId": "trace-hqovog",
+    "spanId": "span-rc1dpz",
+    "commit": "3048951",
+    "metadata": {
+      "example": true,
+      "rand": 923
+    }
+  },
+  {
+    "level": "info",
+    "message": "Memory usage high",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:42:05.555Z",
+    "traceId": "trace-riunqz",
+    "spanId": "span-zmr8du",
+    "commit": "1e6c0c4",
+    "metadata": {
+      "example": true,
+      "rand": 203
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Timeout while calling API",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:42:05.737Z",
+    "traceId": "trace-8avk7j",
+    "spanId": "span-zdz1k6",
+    "commit": "ba41eaf",
+    "metadata": {
+      "example": true,
+      "rand": 792
+    }
+  },
+  {
+    "level": "debug",
+    "message": "New deployment completed",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:42:18.671Z",
+    "traceId": "trace-mn4li4",
+    "spanId": "span-1ya9bv",
+    "commit": "31ada73",
+    "metadata": {
+      "example": true,
+      "rand": 715
+    }
+  },
+  {
+    "level": "error",
+    "message": "Cache cleared",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:42:18.937Z",
+    "traceId": "trace-3x51uy",
+    "spanId": "span-vm6lkt",
+    "commit": "4ace736",
+    "metadata": {
+      "example": true,
+      "rand": 691
+    }
+  },
+  {
+    "level": "debug",
+    "message": "User login successful",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:42:33.505Z",
+    "traceId": "trace-o5io0t",
+    "spanId": "span-g5bdyc",
+    "commit": "815d32b",
+    "metadata": {
+      "example": true,
+      "rand": 454
+    }
+  },
+  {
+    "level": "warn",
+    "message": "New deployment completed",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:42:33.804Z",
+    "traceId": "trace-pdup2a",
+    "spanId": "span-o6eb3m",
+    "commit": "fee1a7c",
+    "metadata": {
+      "example": true,
+      "rand": 727
+    }
+  },
+  {
+    "level": "info",
+    "message": "Memory usage high",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:42:34.220Z",
+    "traceId": "trace-hvkt9s",
+    "spanId": "span-qlwcc3",
+    "commit": "f95cca7",
+    "metadata": {
+      "example": true,
+      "rand": 402
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Database connection failed",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:42:34.621Z",
+    "traceId": "trace-y3mijf",
+    "spanId": "span-18iprh",
+    "commit": "50848f5",
+    "metadata": {
+      "example": true,
+      "rand": 918
+    }
+  },
+  {
+    "level": "info",
+    "message": "User login successful",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:43:41.672Z",
+    "traceId": "trace-fas62k",
+    "spanId": "span-o30vct",
+    "commit": "53707f2",
+    "metadata": {
+      "example": true,
+      "rand": 681
+    }
+  },
+  {
+    "level": "error",
+    "message": "Timeout while calling API",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:43:41.835Z",
+    "traceId": "trace-kegk8z",
+    "spanId": "span-vjcmm5",
+    "commit": "dd2f755",
+    "metadata": {
+      "example": true,
+      "rand": 913
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Cache cleared",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:44:07.369Z",
+    "traceId": "trace-0hwctc",
+    "spanId": "span-tp6l8k",
+    "commit": "be5172d",
+    "metadata": {
+      "example": true,
+      "rand": 763
+    }
+  },
+  {
+    "level": "error",
+    "message": "Cache cleared",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:44:07.535Z",
+    "traceId": "trace-sqzfdp",
+    "spanId": "span-pea63d",
+    "commit": "f007591",
+    "metadata": {
+      "example": true,
+      "rand": 733
+    }
+  },
+  {
+    "level": "warn",
+    "message": "New deployment completed",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:44:50.554Z",
+    "traceId": "trace-7xcnop",
+    "spanId": "span-o7q7z7",
+    "commit": "9f87221",
+    "metadata": {
+      "example": true,
+      "rand": 569
+    }
+  },
+  {
+    "level": "error",
+    "message": "User login successful",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:44:50.739Z",
+    "traceId": "trace-1ylall",
+    "spanId": "span-vssbih",
+    "commit": "749e2f3",
+    "metadata": {
+      "example": true,
+      "rand": 561
+    }
+  },
+  {
+    "level": "info",
+    "message": "Memory usage high",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:46:15.372Z",
+    "traceId": "trace-s3wmj2",
+    "spanId": "span-whjmq0",
+    "commit": "7d31eeb",
+    "metadata": {
+      "example": true,
+      "rand": 737
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Database connection failed",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:46:15.502Z",
+    "traceId": "trace-l5stu1",
+    "spanId": "span-2acxhc",
+    "commit": "f9e1d6f",
+    "metadata": {
+      "example": true,
+      "rand": 894
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Database connection failed",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:15.654Z",
+    "traceId": "trace-k6y571",
+    "spanId": "span-1b7s7o",
+    "commit": "428ab98",
+    "metadata": {
+      "example": true,
+      "rand": 14
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Memory usage high",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:46:23.688Z",
+    "traceId": "trace-hwkdc8",
+    "spanId": "span-n5jnl4",
+    "commit": "a15838f",
+    "metadata": {
+      "example": true,
+      "rand": 767
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Memory usage high",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:46:24.504Z",
+    "traceId": "trace-uibf1o",
+    "spanId": "span-3rxuog",
+    "commit": "29fb5fd",
+    "metadata": {
+      "example": true,
+      "rand": 292
+    }
+  },
+  {
+    "level": "info",
+    "message": "Database connection failed",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:25.839Z",
+    "traceId": "trace-6cmhfs",
+    "spanId": "span-qfmz7t",
+    "commit": "2c383f7",
+    "metadata": {
+      "example": true,
+      "rand": 103
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Cache cleared",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:46:26.953Z",
+    "traceId": "trace-dfglg1",
+    "spanId": "span-rm0hn3",
+    "commit": "54a5f99",
+    "metadata": {
+      "example": true,
+      "rand": 340
+    }
+  },
+  {
+    "level": "debug",
+    "message": "New deployment completed",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:46:27.120Z",
+    "traceId": "trace-sfipr1",
+    "spanId": "span-dvsip6",
+    "commit": "83575c5",
+    "metadata": {
+      "example": true,
+      "rand": 761
+    }
+  },
+  {
+    "level": "info",
+    "message": "New deployment completed",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:46:27.271Z",
+    "traceId": "trace-y2o094",
+    "spanId": "span-nq0ghd",
+    "commit": "91a0899",
+    "metadata": {
+      "example": true,
+      "rand": 35
+    }
+  },
+  {
+    "level": "info",
+    "message": "Timeout while calling API",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:46:27.438Z",
+    "traceId": "trace-sf0vxc",
+    "spanId": "span-0tmuyl",
+    "commit": "f99ae06",
+    "metadata": {
+      "example": true,
+      "rand": 968
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Cache cleared",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:46:27.603Z",
+    "traceId": "trace-s4x02r",
+    "spanId": "span-jrr9wn",
+    "commit": "b24025e",
+    "metadata": {
+      "example": true,
+      "rand": 668
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Timeout while calling API",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:27.753Z",
+    "traceId": "trace-wm6kjc",
+    "spanId": "span-nh8bji",
+    "commit": "9aa173b",
+    "metadata": {
+      "example": true,
+      "rand": 150
+    }
+  },
+  {
+    "level": "info",
+    "message": "Memory usage high",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:27.903Z",
+    "traceId": "trace-obrsxl",
+    "spanId": "span-fpdaac",
+    "commit": "4684f70",
+    "metadata": {
+      "example": true,
+      "rand": 385
+    }
+  },
+  {
+    "level": "info",
+    "message": "Database connection failed",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:28.055Z",
+    "traceId": "trace-77js8x",
+    "spanId": "span-n41ben",
+    "commit": "bd1b4a5",
+    "metadata": {
+      "example": true,
+      "rand": 481
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Database connection failed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:46:28.189Z",
+    "traceId": "trace-s6nm11",
+    "spanId": "span-i3f6kz",
+    "commit": "72a1427",
+    "metadata": {
+      "example": true,
+      "rand": 536
+    }
+  },
+  {
+    "level": "warn",
+    "message": "New deployment completed",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:46:28.319Z",
+    "traceId": "trace-1rjuu0",
+    "spanId": "span-bg1kih",
+    "commit": "3ab3b4c",
+    "metadata": {
+      "example": true,
+      "rand": 464
+    }
+  },
+  {
+    "level": "warn",
+    "message": "User login successful",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:46:28.454Z",
+    "traceId": "trace-ixyu5p",
+    "spanId": "span-o4ji98",
+    "commit": "87babd5",
+    "metadata": {
+      "example": true,
+      "rand": 397
+    }
+  },
+  {
+    "level": "warn",
+    "message": "New deployment completed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:46:29.839Z",
+    "traceId": "trace-25vti9",
+    "spanId": "span-q8bj5b",
+    "commit": "98b3b05",
+    "metadata": {
+      "example": true,
+      "rand": 361
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Database connection failed",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:46:30.655Z",
+    "traceId": "trace-xfozef",
+    "spanId": "span-6vnj4d",
+    "commit": "841850b",
+    "metadata": {
+      "example": true,
+      "rand": 544
+    }
+  },
+  {
+    "level": "error",
+    "message": "Database connection failed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:46:32.304Z",
+    "traceId": "trace-2zww2a",
+    "spanId": "span-9trgwd",
+    "commit": "c11dd52",
+    "metadata": {
+      "example": true,
+      "rand": 294
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Cache cleared",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:46:34.389Z",
+    "traceId": "trace-xlymrz",
+    "spanId": "span-5awk19",
+    "commit": "cbfc580",
+    "metadata": {
+      "example": true,
+      "rand": 993
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Database connection failed",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:46:34.555Z",
+    "traceId": "trace-aa75l2",
+    "spanId": "span-73x4z7",
+    "commit": "1ecc86c",
+    "metadata": {
+      "example": true,
+      "rand": 502
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Memory usage high",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:47.904Z",
+    "traceId": "trace-fvsz6o",
+    "spanId": "span-06autj",
+    "commit": "1e0e54d",
+    "metadata": {
+      "example": true,
+      "rand": 387
+    }
+  },
+  {
+    "level": "info",
+    "message": "Timeout while calling API",
+    "resourceId": "frontend",
+    "timestamp": "2025-08-10T15:46:48.721Z",
+    "traceId": "trace-icdlzq",
+    "spanId": "span-9ak9dl",
+    "commit": "b26c04e",
+    "metadata": {
+      "example": true,
+      "rand": 944
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Timeout while calling API",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:46:49.053Z",
+    "traceId": "trace-byyhj2",
+    "spanId": "span-c7xjan",
+    "commit": "b5df976",
+    "metadata": {
+      "example": true,
+      "rand": 391
+    }
+  },
+  {
+    "level": "info",
+    "message": "Memory usage high",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:46:56.786Z",
+    "traceId": "trace-pb63e6",
+    "spanId": "span-a156as",
+    "commit": "6b7d3b3",
+    "metadata": {
+      "example": true,
+      "rand": 930
+    }
+  },
+  {
+    "level": "info",
+    "message": "New deployment completed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:46:59.987Z",
+    "traceId": "trace-k97cnl",
+    "spanId": "span-f6eb5l",
+    "commit": "66b2e53",
+    "metadata": {
+      "example": true,
+      "rand": 166
+    }
+  },
+  {
+    "level": "warn",
+    "message": "New deployment completed",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:47:00.185Z",
+    "traceId": "trace-b46lvy",
+    "spanId": "span-8r0z5s",
+    "commit": "ed568b3",
+    "metadata": {
+      "example": true,
+      "rand": 4
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Cache cleared",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:47:00.454Z",
+    "traceId": "trace-6dxteg",
+    "spanId": "span-ntm6qf",
+    "commit": "7eb9a7f",
+    "metadata": {
+      "example": true,
+      "rand": 501
+    }
+  },
+  {
+    "level": "warn",
+    "message": "User login successful",
+    "resourceId": "db-node",
+    "timestamp": "2025-08-10T15:47:15.172Z",
+    "traceId": "trace-04h4p1",
+    "spanId": "span-z42qxq",
+    "commit": "ea13382",
+    "metadata": {
+      "example": true,
+      "rand": 265
+    }
+  },
+  {
+    "level": "error",
+    "message": "Timeout while calling API",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:47:15.336Z",
+    "traceId": "trace-ortcn1",
+    "spanId": "span-9h7tjr",
+    "commit": "fc46ba1",
+    "metadata": {
+      "example": true,
+      "rand": 741
+    }
+  },
+  {
+    "level": "error",
+    "message": "New deployment completed",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:47:15.503Z",
+    "traceId": "trace-532r23",
+    "spanId": "span-cx31zc",
+    "commit": "0f1ed6e",
+    "metadata": {
+      "example": true,
+      "rand": 815
+    }
+  },
+  {
+    "level": "info",
+    "message": "Memory usage high",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:47:15.653Z",
+    "traceId": "trace-o90tit",
+    "spanId": "span-j0e7uu",
+    "commit": "03729e5",
+    "metadata": {
+      "example": true,
+      "rand": 215
+    }
+  },
+  {
+    "level": "debug",
+    "message": "Cache cleared",
+    "resourceId": "backend",
+    "timestamp": "2025-08-10T15:47:15.803Z",
+    "traceId": "trace-7rh4hz",
+    "spanId": "span-p95o62",
+    "commit": "453d578",
+    "metadata": {
+      "example": true,
+      "rand": 163
+    }
+  },
+  {
+    "level": "info",
+    "message": "User login successful",
+    "resourceId": "server-2",
+    "timestamp": "2025-08-10T15:47:15.969Z",
+    "traceId": "trace-a6mqrq",
+    "spanId": "span-ic2vg6",
+    "commit": "17944fb",
+    "metadata": {
+      "example": true,
+      "rand": 856
+    }
+  },
+  {
+    "level": "error",
+    "message": "Cache cleared",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:47:16.103Z",
+    "traceId": "trace-pxgctb",
+    "spanId": "span-3vmq89",
+    "commit": "bd2bec3",
+    "metadata": {
+      "example": true,
+      "rand": 674
+    }
+  },
+  {
+    "level": "warn",
+    "message": "Timeout while calling API",
+    "resourceId": "server-1",
+    "timestamp": "2025-08-10T15:47:16.253Z",
+    "traceId": "trace-v1r2it",
+    "spanId": "span-bkhj3y",
+    "commit": "2c73194",
+    "metadata": {
+      "example": true,
+      "rand": 632
+    }
+  }
+]
